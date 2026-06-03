@@ -1,5 +1,5 @@
 # Variables
-CXX = g++
+CXX = clang++
 CXXFLAGS = -Wall -Wextra -std=c++17
 TARGET = my_program
 SRC = src/main.cpp
